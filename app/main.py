@@ -6,7 +6,7 @@ from starlette.middleware.cors import CORSMiddleware
 from app.api.api import router as api_router
 from app.db.settings import init
 
-app = FastAPI(config.PROJECT_NAME, openapi_url="/api/v1/openapi.json")
+app = FastAPI(title=config.PROJECT_NAME, openapi_url="/api/v1/openapi.json")
 
 origins = [
     "http://localhost:8080",
